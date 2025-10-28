@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import Popup from '../components/Popup'
 
-const API_URL = 'http://127.0.0.1:8000/api'
+const API_URL = 'http://laravelreactcrudsakila.test:81/api'
+// const API_URL = 'http://127.0.0.1:8000/api'
 
 export default function ActorForm() {
     const { id } = useParams()
